@@ -1,0 +1,157 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 200;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 52px;
+  background: rgba(8, 8, 8, 0.78);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  transition: padding 0.4s ease;
+}
+
+.headerRtl {
+  direction: rtl;
+}
+
+.headerLogo {
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  font-weight: 900;
+  color: var(--gold);
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.headerLogo span {
+  color: #fff;
+}
+
+.headerNav {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+}
+
+.headerNav a {
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.65);
+  text-decoration: none;
+  position: relative;
+  transition: color 0.2s;
+}
+
+.headerNav a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  right: 0;
+  height: 1.5px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
+.headerNav a:hover {
+  color: #fff;
+}
+
+.headerNav a:hover::after {
+  transform: scaleX(1);
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.langBtn {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(212, 168, 67, 0.3);
+  border-radius: 999px;
+  padding: 6px 15px;
+  cursor: pointer;
+  transition: background 0.25s, transform 0.2s;
+  font-family: inherit;
+}
+
+.langBtn:hover {
+  background: rgba(212, 168, 67, 0.16);
+  transform: scale(1.04);
+}
+
+.langFlag {
+  width: 20px;
+  height: 20px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.langLabel {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 0.04em;
+}
+
+.btn {
+  font-family: inherit;
+  font-weight: 700;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+  white-space: nowrap;
+}
+
+.btnPrimary {
+  background: var(--gold);
+  color: #000;
+  font-size: 14px;
+  padding: 10px 24px;
+  letter-spacing: 0.02em;
+}
+
+.btnPrimary:hover {
+  background: var(--gold2);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(212, 168, 67, 0.38);
+}
+
+.btnOutline {
+  background: transparent;
+  color: #fff;
+  font-size: 14px;
+  padding: 10px 24px;
+  border: 1.5px solid rgba(255, 255, 255, 0.28);
+  transition: border-color 0.2s, color 0.2s, transform 0.15s;
+}
+
+.btnOutline:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 0 20px;
+  }
+  .headerNav {
+    display: none;
+  }
+}

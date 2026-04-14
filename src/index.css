@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=DM+Sans:wght@300;400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg:           #0a0a0a;
+  --bg2:          #0d0d0d;
+  --gold:         #d4a843;
+  --gold2:        #f0c460;
+  --white:        #ffffff;
+  --muted:        #888888;
+  --cardBg:       #161616;
+  --cardBg2:      #1e1e1e;
+  --fontDisplay:  'Playfair Display', Georgia, serif;
+  --fontBody:     'DM Sans', -apple-system, sans-serif;
+  --fontArabic:   'Noto Naskh Arabic', 'Traditional Arabic', serif;
+  --radius:       16px;
+  --ease:         cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: var(--fontBody);
+  font-size: 16px;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+img,
+svg {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+::-webkit-scrollbar        { width: 6px; }
+::-webkit-scrollbar-track  { background: var(--bg); }
+::-webkit-scrollbar-thumb  { background: #333; border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: var(--gold); }
